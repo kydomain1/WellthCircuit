@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Results - WellthCircuit</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">W</div>
+                    <span>WellthCircuit</span>
+                </a>
+                <button class="menu-toggle" onclick="toggleMenu()">≡</button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Search Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Search Results</h1>
+            <p>Find articles that match your interests</p>
+        </div>
+    </section>
+
+    <section class="search-section">
+        <div class="container">
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search articles..." onkeyup="performSearch()">
+                <button onclick="performSearch()">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Search Info -->
+        <div id="searchInfo" style="text-align: center; margin: 2rem 0; font-size: 1.1rem; color: var(--text-light);">
+            <p>Enter keywords to search our articles</p>
+        </div>
+
+        <!-- Search Results -->
+        <div class="blog-grid" id="searchResults">
+            <!-- Search results will be displayed here -->
+        </div>
+
+        <!-- No Results Message -->
+        <div id="noResults" style="display: none; text-align: center; padding: 4rem 2rem;">
+            <div style="font-size: 4rem; margin-bottom: 1rem; opacity: 0.3; font-weight: 300;">?</div>
+            <h2 style="color: var(--text-dark); margin-bottom: 1rem;">No Results Found</h2>
+            <p style="color: var(--text-light); margin-bottom: 2rem;">We couldn't find any articles matching your search.</p>
+            <a href="index.html" class="read-more">Browse All Articles</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>WellthCircuit</h4>
+                    <p>Your guide to a better lifestyle with curated content on fashion, health, home, travel, finance, and food.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="index.html">Fashion & Accessories</a></li>
+                        <li><a href="index.html">Health & Beauty</a></li>
+                        <li><a href="index.html">Home & Garden</a></li>
+                        <li><a href="index.html">Travel & Accommodation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 WellthCircuit. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/search.js"></script>
+</body>
+</html>
+

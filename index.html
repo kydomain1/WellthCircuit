@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WellthCircuit - Your guide to a better lifestyle. Discover curated content on sustainable fashion, luxury skincare, home gardening, boutique hotels, investment strategies, and more.">
+    <meta name="keywords" content="lifestyle blog, fashion, beauty, home garden, travel, finance, food, wellness, sustainable living">
+    <meta name="author" content="WellthCircuit">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="WellthCircuit - Lifestyle & Wellness Blog">
+    <meta property="og:description" content="Discover the best in fashion, beauty, home, travel, finance, and food">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wellthcircuit.com">
+    <meta property="og:image" content="https://wellthcircuit.com/images/og-image.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="WellthCircuit - Lifestyle & Wellness Blog">
+    <meta name="twitter:description" content="Discover the best in fashion, beauty, home, travel, finance, and food">
+    <meta name="twitter:image" content="https://wellthcircuit.com/images/twitter-card.jpg">
+    
+    <title>WellthCircuit - Lifestyle & Wellness Blog</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23E8B4B8'/%3E%3Ctext x='50' y='70' font-size='60' font-weight='700' text-anchor='middle' fill='white'%3EW%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">W</div>
+                    <span>WellthCircuit</span>
+                </a>
+                <button class="menu-toggle" onclick="toggleMenu()">≡</button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Welcome to WellthCircuit</h1>
+            <p>Discover the best in fashion, beauty, home, travel, finance, and food</p>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search articles..." onkeypress="handleSearchEnter(event)">
+                <button onclick="goToSearch()">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div class="container">
+            <div class="category-filters">
+                <button class="category-btn active" onclick="filterCategory('all')">All</button>
+                <button class="category-btn" onclick="filterCategory('Fashion & Accessories')">Fashion & Accessories</button>
+                <button class="category-btn" onclick="filterCategory('Health & Beauty')">Health & Beauty</button>
+                <button class="category-btn" onclick="filterCategory('Home & Garden')">Home & Garden</button>
+                <button class="category-btn" onclick="filterCategory('Travel & Accommodation')">Travel & Accommodation</button>
+                <button class="category-btn" onclick="filterCategory('Finance & Insurance')">Finance & Insurance</button>
+                <button class="category-btn" onclick="filterCategory('Food & Beverage')">Food & Beverage</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="blog-grid" id="blogGrid">
+            <!-- Blog cards will be dynamically inserted here -->
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination" id="pagination">
+            <!-- Pagination buttons will be dynamically inserted here -->
+        </div>
+    </main>
+
+    <!-- Sidebar Widget -->
+    <aside class="container">
+        <div class="sidebar">
+            <h3>Follow Us</h3>
+            <div class="social-links">
+                <a href="https://facebook.com/wellthcircuit" target="_blank" rel="noopener noreferrer" class="social-icon" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://instagram.com/wellthcircuit" target="_blank" rel="noopener noreferrer" class="social-icon" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://twitter.com/wellthcircuit" target="_blank" rel="noopener noreferrer" class="social-icon" title="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="https://pinterest.com/wellthcircuit" target="_blank" rel="noopener noreferrer" class="social-icon" title="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                <a href="https://youtube.com/@wellthcircuit" target="_blank" rel="noopener noreferrer" class="social-icon" title="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>WellthCircuit</h4>
+                    <p>Your guide to a better lifestyle with curated content on fashion, health, home, travel, finance, and food.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="index.html">Fashion & Accessories</a></li>
+                        <li><a href="index.html">Health & Beauty</a></li>
+                        <li><a href="index.html">Home & Garden</a></li>
+                        <li><a href="index.html">Travel & Accommodation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 WellthCircuit. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
